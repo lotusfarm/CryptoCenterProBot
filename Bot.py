@@ -2,8 +2,8 @@ import logging
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, filters, ContextTypes, ConversationHandler
 
-TOKEN = 8614906840:AAGob1iKzaXdQuoVd2EePWBB
-hTUE4G7k_h8
+TOKEN = TOKEN = "8614906840:AAGob1iKzaXdQuoVd2EePWBBhTUE4G7k_h8"
+
 
 logging.basicConfig(level=logging.INFO)
 
